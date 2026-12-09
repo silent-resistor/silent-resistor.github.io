@@ -3,7 +3,7 @@ title = "Alfred - Web-pentesting - tryhackme"
 date = "2026-12-08"
 author = "Silent Resistor"
 +++
-sc
+
 ## 1. Recon and intial Foot hold.
 - Nmap scan reveals the Jenkins hosted at 8080.
 - It works with default creds: admin/admin

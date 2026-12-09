@@ -1,7 +1,7 @@
 baseurl = "https://silent-resistor.github.io/"
 languageCode = "en-us"
 theme = "terminal"
-pagination.pagerSize = 5
+pagination.pagerSize = 1000
 
 [markup.goldmark.renderer]
   unsafe = true
